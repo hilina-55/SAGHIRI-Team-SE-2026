@@ -31,8 +31,8 @@ SAGHIRI-Team-SE-2026/
 └── diagrams/
     │
     ├── use-case/
-    │   ├── use-case-diagram.png
-    │   └── use-case-diagram.drawio
+    │   ├── SAGHIRI_use_case.png
+    │   └── SAGHIRI_use_case.drawio
     │
     ├── sequence/
     │   ├── fever-prediction-sequence.png
@@ -43,8 +43,8 @@ SAGHIRI-Team-SE-2026/
     │   └── fever-prediction-activity.drawio
     │
     └── class/
-        ├── class-diagram.png
-        └── class-diagram.drawio
+        ├── class.png
+        └── class.drawio
 ```
 
 ## System Diagrams
