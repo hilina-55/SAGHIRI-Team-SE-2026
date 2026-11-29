@@ -35,16 +35,26 @@ SAGHIRI-Team-SE-2026/
     │   └── SAGHIRI_use_case.drawio
     │
     ├── sequence/
-    │   ├── fever-prediction-sequence.png
-    │   └── fever-prediction-sequence.drawio
+    │   ├── SAGHIRI_fever-prediction-sequence.png
+    │   ├── saghiri_fever-prediction-sequence.drawio
+    │   ├── sequence_diagram_manage_medical_reminders.png
+    │   ├── viewVaccination_Sequence_Diagram-Activity Diagram - View Vaccination Schedule.drawio.svg
+    │   ├── viewVaccination_Sequence_Diagram.drawio
+    │   ├── activity_diagram_manage_medical_reminders.png
+    │   └── activity_diagram_manage_medical_reminders.drawio
     │
     ├── activity/
-    │   ├── fever-prediction-activity.png
-    │   └── fever-prediction-activity.drawio
+    │   ├── SAGHIRI_fever-prediction-activity.png
+    │   ├── saghiri_fever-prediction-activity.drawio
+    │   ├── Monitor real time vital signs diagrame.png
+    │   ├── View_Vaccination_schedule_Activity-Activity Diagram - View Vaccination Schedule.drawio.svg
+    │   ├── View_Vaccination_schedule_Activity.drawio
+    │   ├── activity_diagram_manage_medical_reminders.png
+    │   └── activity_diagram_manage_medical_reminders.drawio
     │
     └── class/
-        ├── class.png
-        └── class.drawio
+        ├── SAGHIRI_class.png
+        └── SAGHIRI_class.drawio
 ```
 
 ## System Diagrams
